@@ -68,7 +68,7 @@ npm run preview
 
 The app links to a deployed Stellar Testnet contract on Stellar Expert.
 
-- Contract explorer: https://stellar.expert/explorer/testnet/contract/CBN7CW4XAP4IU3ODAFOFRJHM3SZ4BJI4TQMDNMUR6IBVQA24JZOHPT3Y
+- Contract explorer: https://stellar.expert/explorer/testnet/contract/CB7M644CYVVGCTLMDIDX4BAZES4D3VX7EDIOBUJNC2H2WQ7UOYDFLBJG
 
 ## Notes
 

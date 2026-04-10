@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { checkConnection, createChannel, joinChannel, sendMemo, getMemo, getChannel, listChannels, getChannelMessageCount } from "../../lib/stellar.js";
 
 const nowTs = () => Math.floor(Date.now() / 1000);
-const CONTRACT_LINK = "https://stellar.expert/explorer/testnet/contract/CBN7CW4XAP4IU3ODAFOFRJHM3SZ4BJI4TQMDNMUR6IBVQA24JZOHPT3Y";
+const CONTRACT_LINK = "https://stellar.expert/explorer/testnet/contract/CB7M644CYVVGCTLMDIDX4BAZES4D3VX7EDIOBUJNC2H2WQ7UOYDFLBJG";
 
 const toOutput = (value) => {
     if (typeof value === "string") return value;

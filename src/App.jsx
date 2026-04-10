@@ -2,8 +2,8 @@
 import ChatPage from "./pages/ChatPage.jsx";
 import "./App.css";
 
-const CONTRACT_LINK = "https://stellar.expert/explorer/testnet/contract/CBN7CW4XAP4IU3ODAFOFRJHM3SZ4BJI4TQMDNMUR6IBVQA24JZOHPT3Y";
-const CONTRACT_ID = "CBN7CW4XAP4IU3ODAFOFRJHM3SZ4BJI4TQMDNMUR6IBVQA24JZOHPT3Y";
+const CONTRACT_LINK = "https://stellar.expert/explorer/testnet/contract/CB7M644CYVVGCTLMDIDX4BAZES4D3VX7EDIOBUJNC2H2WQ7UOYDFLBJG";
+const CONTRACT_ID = "CB7M644CYVVGCTLMDIDX4BAZES4D3VX7EDIOBUJNC2H2WQ7UOYDFLBJG";
 
 const shortenContract = (id) => `${id.slice(0, 7)}...${id.slice(-7)}`;
 
